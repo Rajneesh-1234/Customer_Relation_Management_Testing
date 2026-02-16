@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+	<listeners>
+		<listener class-name="listeners.TestListener" />
+	</listeners>
+	<test thread-count="5" name="Test">
+		<classes>
+		     /*---------- homepage test section start here -----*/
+			<class name="homepage.LoginTest" />
+			/*---------- dashboard test section start here -----*/
+			<class name="dashboard.DashboardTest"/>
+			<class name="dashboard.ShowDashboardTest"/>
+			/*---------- profile test section start here -----*/
+			<class name="profile.ViewProfileTest"/>
+			/*---------- pos test section start here -----*/
+			<class name="pos.ViewPosTest"/>
+			<class name="pos.SearchItemTest"/>
+			/*---------- people customer test section start here -----*/
+			<class name="people.ViewPeopleTest"/>
+			<class name="people.ViewCustomerTest"/>
+			<class name="people.AddCustomerTest"/>
+			<class name="people.CreateCustomerTest"/>
+			<class name="people.SearchCustomerTest"/>
+			<class name="people.EditCustomerTest"/>
+			<class name="people.DeleteCustomerTest"/>
+			<class name="people.SalesCustomerTest"/>
+			
+			/*---------- people supplier test section start here -----*/
+			<class name="people.ViewPeopleTest"/>
+			<class name="people.ViewSupplierTest"/>
+			<class name="people.AddCustomerTest"/>
+			<class name="people.CreateCustomerTest"/>
+			<class name="people.SearchCustomerTest"/>
+			<class name="people.EditCustomerTest"/>
+			<class name="people.DeleteCustomerTest"/>
+			
+			/*---------- product test section start here -----*/
+			<class name="product.ViewProductTest"/>
+			<class name="product.ViewProductListTest"/>
+			<class name="product.AddNewProductTest"/>
+			<class name="product.CreateNewProductTest"/>
+			<class name="product.ViewProductImportTest"/>
+			<class name="product.ViewBrandTest"/>
+			<class name="product.ViewCategoryTest"/>
+			<class name="product.ViewUnitTest"/>
+			
+			/*---------- sale test section start here -----*/
+			<class name="sale.ViewSaleTest"/>
+			<class name="sale.ViewSaleListTest"/>
+			
+			/*---------- purchase test section start here -----*/
+			<class name="purchase.ViewPurchaseTest"/>
+			<class name="purchase.ViewPurchaseListTest"/>
+			<class name="purchase.ViewPurchaseCreateTest"/>
+			
+			/*---------- reports test section start here -----*/
+			<class name="reports.ViewReportsTest"/>
+			<class name="reports.ViewSalesSummaryTest"/>
+			<class name="reports.ViewSalesTest"/>
+			<class name="reports.ViewInventoryTest"/>
+			
+			/*---------- settings test section start here -----*/
+			<class name="settings.ViewWebsiteSettingTest"/>
+			<class name="settings.ViewGeneralSettingTest"/>
+			<class name="settings.ViewInventoryTest"/>
+			
+			/*---------- role test section start here -----*/
+			<class name="role.ViewRolePermissionTest"/>
+			<class name="role.ViewRolesTest"/>
+			<class name="role.ViewPermissionTest"/>
+			<class name="role.ViewUserManagementTest"/>
+			
+			/*---------- logout test section start here -----*/
+			<class name="logout.Logout"/>
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
