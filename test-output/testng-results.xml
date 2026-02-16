@@ -1,0 +1,825 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="43" passed="37" failed="6" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-13T02:46:31 IST" name="Suite" finished-at="2026-02-13T02:48:13 IST" duration-ms="102425">
+    <groups>
+    </groups>
+    <test started-at="2026-02-13T02:46:31 IST" name="Test" finished-at="2026-02-13T02:48:13 IST" duration-ms="102425">
+      <class name="people.AddCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.AddCustomerTest@651aed93]" started-at="2026-02-13T02:47:18 IST" name="initPages" finished-at="2026-02-13T02:47:18 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewPos()[pri:0, instance:people.AddCustomerTest@651aed93]" started-at="2026-02-13T02:47:18 IST" name="testViewPos" description="add customer test here" finished-at="2026-02-13T02:47:21 IST" duration-ms="3325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewPos -->
+      </class> <!-- people.AddCustomerTest -->
+      <class name="reports.ViewSalesSummaryTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:reports.ViewSalesSummaryTest@4ef782af]" started-at="2026-02-13T02:47:43 IST" name="initPages" finished-at="2026-02-13T02:47:43 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testSalesSummary()[pri:0, instance:reports.ViewSalesSummaryTest@4ef782af]" started-at="2026-02-13T02:47:43 IST" name="testSalesSummary" description="view sales summary test here" finished-at="2026-02-13T02:47:44 IST" duration-ms="1052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSalesSummary -->
+      </class> <!-- reports.ViewSalesSummaryTest -->
+      <class name="dashboard.DashboardTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:dashboard.DashboardTest@1130520d]" started-at="2026-02-13T02:47:00 IST" name="initPages" finished-at="2026-02-13T02:47:00 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="verifyButtons()[pri:0, instance:dashboard.DashboardTest@1130520d]" started-at="2026-02-13T02:47:00 IST" name="verifyButtons" finished-at="2026-02-13T02:47:00 IST" duration-ms="205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyButtons -->
+        <test-method signature="verifyCharts()[pri:0, instance:dashboard.DashboardTest@1130520d]" started-at="2026-02-13T02:47:00 IST" name="verifyCharts" finished-at="2026-02-13T02:47:00 IST" duration-ms="161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCharts -->
+        <test-method signature="verifyDashboardLoaded()[pri:0, instance:dashboard.DashboardTest@1130520d]" started-at="2026-02-13T02:47:00 IST" name="verifyDashboardLoaded" finished-at="2026-02-13T02:47:01 IST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashboardLoaded -->
+        <test-method signature="verifyLinks()[pri:0, instance:dashboard.DashboardTest@1130520d]" started-at="2026-02-13T02:47:01 IST" name="verifyLinks" finished-at="2026-02-13T02:47:01 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLinks -->
+        <test-method signature="verifySidebarMenus()[pri:0, instance:dashboard.DashboardTest@1130520d]" started-at="2026-02-13T02:47:01 IST" name="verifySidebarMenus" finished-at="2026-02-13T02:47:01 IST" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySidebarMenus -->
+      </class> <!-- dashboard.DashboardTest -->
+      <class name="people.EditCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.EditCustomerTest@5456afaa]" started-at="2026-02-13T02:47:25 IST" name="initPages" finished-at="2026-02-13T02:47:25 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testEditCustomer()[pri:0, instance:people.EditCustomerTest@5456afaa]" started-at="2026-02-13T02:47:25 IST" name="testEditCustomer" description="edit customer test here" finished-at="2026-02-13T02:47:26 IST" duration-ms="184" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[6]/div[1]/button[2]"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//tbody/tr[1]/td[6]/div[1]/button[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[6]/div[1]/button[2]"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//tbody/tr[1]/td[6]/div[1]/button[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy17.click(Unknown Source)
+at people.EditCustomer.editCustomer(EditCustomer.java:22)
+at people.EditCustomerTest.testEditCustomer(EditCustomerTest.java:24)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEditCustomer -->
+      </class> <!-- people.EditCustomerTest -->
+      <class name="role.ViewPermissionTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:role.ViewPermissionTest@2fba3fc4]" started-at="2026-02-13T02:48:09 IST" name="initPages" finished-at="2026-02-13T02:48:09 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testPermission()[pri:0, instance:role.ViewPermissionTest@2fba3fc4]" started-at="2026-02-13T02:48:09 IST" name="testPermission" description="view permission test here" finished-at="2026-02-13T02:48:11 IST" duration-ms="2495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPermission -->
+      </class> <!-- role.ViewPermissionTest -->
+      <class name="role.ViewRolePermissionTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:role.ViewRolePermissionTest@5d43661b]" started-at="2026-02-13T02:48:05 IST" name="initPages" finished-at="2026-02-13T02:48:05 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testRolePermission()[pri:0, instance:role.ViewRolePermissionTest@5d43661b]" started-at="2026-02-13T02:48:05 IST" name="testRolePermission" description="view role permission test here" finished-at="2026-02-13T02:48:05 IST" duration-ms="254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRolePermission -->
+      </class> <!-- role.ViewRolePermissionTest -->
+      <class name="pos.ViewPosTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:pos.ViewPosTest@895e367]" started-at="2026-02-13T02:47:08 IST" name="initPages" finished-at="2026-02-13T02:47:08 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewPos()[pri:0, instance:pos.ViewPosTest@895e367]" started-at="2026-02-13T02:47:08 IST" name="testViewPos" description="view pos test here" finished-at="2026-02-13T02:47:12 IST" duration-ms="3200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewPos -->
+      </class> <!-- pos.ViewPosTest -->
+      <class name="sale.ViewSaleTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:sale.ViewSaleTest@4d518b32]" started-at="2026-02-13T02:47:37 IST" name="initPages" finished-at="2026-02-13T02:47:37 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testSale()[pri:0, instance:sale.ViewSaleTest@4d518b32]" started-at="2026-02-13T02:47:37 IST" name="testSale" description="view sale test here" finished-at="2026-02-13T02:47:38 IST" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSale -->
+      </class> <!-- sale.ViewSaleTest -->
+      <class name="dashboard.ShowDashboardTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:dashboard.ShowDashboardTest@5f77d0f9]" started-at="2026-02-13T02:47:01 IST" name="initPages" finished-at="2026-02-13T02:47:01 IST" duration-ms="35" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testShowDashboard()[pri:0, instance:dashboard.ShowDashboardTest@5f77d0f9]" started-at="2026-02-13T02:47:01 IST" name="testShowDashboard" description="show dashboard test" finished-at="2026-02-13T02:47:03 IST" duration-ms="1894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testShowDashboard -->
+      </class> <!-- dashboard.ShowDashboardTest -->
+      <class name="sale.ViewSaleListTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:sale.ViewSaleListTest@4bd31064]" started-at="2026-02-13T02:47:38 IST" name="initPages" finished-at="2026-02-13T02:47:38 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testSaleList()[pri:0, instance:sale.ViewSaleListTest@4bd31064]" started-at="2026-02-13T02:47:38 IST" name="testSaleList" description="view sale list test here" finished-at="2026-02-13T02:47:39 IST" duration-ms="1464" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSaleList -->
+      </class> <!-- sale.ViewSaleListTest -->
+      <class name="reports.ViewInventoryTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:reports.ViewInventoryTest@479cbee5]" started-at="2026-02-13T02:47:45 IST" name="initPages" finished-at="2026-02-13T02:47:45 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testInventory()[pri:0, instance:reports.ViewInventoryTest@479cbee5]" started-at="2026-02-13T02:47:45 IST" name="testInventory" description="view  test here" finished-at="2026-02-13T02:47:51 IST" duration-ms="5658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInventory -->
+      </class> <!-- reports.ViewInventoryTest -->
+      <class name="homepage.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:homepage.LoginTest@5f0fd5a0]" started-at="2026-02-13T02:46:08 IST" name="setup" finished-at="2026-02-13T02:46:30 IST" duration-ms="22446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:homepage.LoginTest@5f0fd5a0]" started-at="2026-02-13T02:46:31 IST" name="initPages" finished-at="2026-02-13T02:46:31 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testLogin()[pri:0, instance:homepage.LoginTest@5f0fd5a0]" started-at="2026-02-13T02:46:31 IST" name="testLogin" description="login test section here" finished-at="2026-02-13T02:47:00 IST" duration-ms="28956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:homepage.LoginTest@5f0fd5a0]" started-at="2026-02-13T02:48:17 IST" name="tearDown" finished-at="2026-02-13T02:48:25 IST" duration-ms="8432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- homepage.LoginTest -->
+      <class name="reports.ViewReportsTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:reports.ViewReportsTest@20d7d6fb]" started-at="2026-02-13T02:47:42 IST" name="initPages" finished-at="2026-02-13T02:47:42 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testReports()[pri:0, instance:reports.ViewReportsTest@20d7d6fb]" started-at="2026-02-13T02:47:42 IST" name="testReports" description="view reports test here" finished-at="2026-02-13T02:47:43 IST" duration-ms="545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testReports -->
+      </class> <!-- reports.ViewReportsTest -->
+      <class name="product.ViewBrandTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.ViewBrandTest@1cb346ea]" started-at="2026-02-13T02:47:34 IST" name="initPages" finished-at="2026-02-13T02:47:34 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testBrand()[pri:0, instance:product.ViewBrandTest@1cb346ea]" started-at="2026-02-13T02:47:34 IST" name="testBrand" description="view brand test here" finished-at="2026-02-13T02:47:35 IST" duration-ms="972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBrand -->
+      </class> <!-- product.ViewBrandTest -->
+      <class name="people.ViewCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.ViewCustomerTest@42b3b079]" started-at="2026-02-13T02:47:16 IST" name="initPages" finished-at="2026-02-13T02:47:16 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewCustomer()[pri:0, instance:people.ViewCustomerTest@42b3b079]" started-at="2026-02-13T02:47:16 IST" name="testViewCustomer" description="view people test here" finished-at="2026-02-13T02:47:18 IST" duration-ms="2182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewCustomer -->
+      </class> <!-- people.ViewCustomerTest -->
+      <class name="purchase.ViewPurchaseCreateTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:purchase.ViewPurchaseCreateTest@7354b8c5]" started-at="2026-02-13T02:47:41 IST" name="initPages" finished-at="2026-02-13T02:47:41 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testPurchaseCreate()[pri:0, instance:purchase.ViewPurchaseCreateTest@7354b8c5]" started-at="2026-02-13T02:47:41 IST" name="testPurchaseCreate" description="view purchase create test here" finished-at="2026-02-13T02:47:42 IST" duration-ms="1424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPurchaseCreate -->
+      </class> <!-- purchase.ViewPurchaseCreateTest -->
+      <class name="people.CreateCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.CreateCustomerTest@4dd6fd0a]" started-at="2026-02-13T02:47:21 IST" name="initPages" finished-at="2026-02-13T02:47:21 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testCreateCustomer()[pri:0, instance:people.CreateCustomerTest@4dd6fd0a]" started-at="2026-02-13T02:47:21 IST" name="testCreateCustomer" description="create customer test here" finished-at="2026-02-13T02:47:24 IST" duration-ms="2447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateCustomer -->
+      </class> <!-- people.CreateCustomerTest -->
+      <class name="product.ViewCategoryTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.ViewCategoryTest@4c012563]" started-at="2026-02-13T02:47:35 IST" name="initPages" finished-at="2026-02-13T02:47:35 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testCategory()[pri:0, instance:product.ViewCategoryTest@4c012563]" started-at="2026-02-13T02:47:35 IST" name="testCategory" description="view category test here" finished-at="2026-02-13T02:47:36 IST" duration-ms="1134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCategory -->
+      </class> <!-- product.ViewCategoryTest -->
+      <class name="role.ViewRolesTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:role.ViewRolesTest@12299890]" started-at="2026-02-13T02:48:05 IST" name="initPages" finished-at="2026-02-13T02:48:05 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testRoles()[pri:0, instance:role.ViewRolesTest@12299890]" started-at="2026-02-13T02:48:05 IST" name="testRoles" description="view roles test here" finished-at="2026-02-13T02:48:09 IST" duration-ms="3689" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRoles -->
+      </class> <!-- role.ViewRolesTest -->
+      <class name="purchase.ViewPurchaseTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:purchase.ViewPurchaseTest@e3c0e40]" started-at="2026-02-13T02:47:39 IST" name="initPages" finished-at="2026-02-13T02:47:39 IST" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testPurchase()[pri:0, instance:purchase.ViewPurchaseTest@e3c0e40]" started-at="2026-02-13T02:47:39 IST" name="testPurchase" description="view purchase test here" finished-at="2026-02-13T02:47:40 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPurchase -->
+      </class> <!-- purchase.ViewPurchaseTest -->
+      <class name="product.AddNewProductTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.AddNewProductTest@6736fa8d]" started-at="2026-02-13T02:47:29 IST" name="initPages" finished-at="2026-02-13T02:47:29 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testAddNewProductBtn()[pri:0, instance:product.AddNewProductTest@6736fa8d]" started-at="2026-02-13T02:47:29 IST" name="testAddNewProductBtn" description="view people test here" finished-at="2026-02-13T02:47:31 IST" duration-ms="1995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewProductBtn -->
+      </class> <!-- product.AddNewProductTest -->
+      <class name="product.ViewProductListTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.ViewProductListTest@4a00d9cf]" started-at="2026-02-13T02:47:28 IST" name="initPages" finished-at="2026-02-13T02:47:28 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewProductList()[pri:0, instance:product.ViewProductListTest@4a00d9cf]" started-at="2026-02-13T02:47:28 IST" name="testViewProductList" description="view people test here" finished-at="2026-02-13T02:47:29 IST" duration-ms="956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewProductList -->
+      </class> <!-- product.ViewProductListTest -->
+      <class name="reports.ViewSalesTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:reports.ViewSalesTest@11d8ae8b]" started-at="2026-02-13T02:47:44 IST" name="initPages" finished-at="2026-02-13T02:47:44 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testSale()[pri:0, instance:reports.ViewSalesTest@11d8ae8b]" started-at="2026-02-13T02:47:44 IST" name="testSale" description="view sales test here" finished-at="2026-02-13T02:47:45 IST" duration-ms="1248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSale -->
+      </class> <!-- reports.ViewSalesTest -->
+      <class name="product.ViewProductTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.ViewProductTest@39d76cb5]" started-at="2026-02-13T02:47:28 IST" name="initPages" finished-at="2026-02-13T02:47:28 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testProduct()[pri:0, instance:product.ViewProductTest@39d76cb5]" started-at="2026-02-13T02:47:28 IST" name="testProduct" description="view people test here" finished-at="2026-02-13T02:47:28 IST" duration-ms="356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProduct -->
+      </class> <!-- product.ViewProductTest -->
+      <class name="people.SalesCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.SalesCustomerTest@1cd629b3]" started-at="2026-02-13T02:47:26 IST" name="initPages" finished-at="2026-02-13T02:47:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testSalesCustomer()[pri:0, instance:people.SalesCustomerTest@1cd629b3]" started-at="2026-02-13T02:47:26 IST" name="testSalesCustomer" description="sales customer test here" finished-at="2026-02-13T02:47:26 IST" duration-ms="21" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[6]/div[1]/button[2]"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//tbody/tr[1]/td[6]/div[1]/button[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[6]/div[1]/button[2]"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//tbody/tr[1]/td[6]/div[1]/button[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy17.click(Unknown Source)
+at people.SalesCustomer.salesCustomer(SalesCustomer.java:18)
+at people.SalesCustomerTest.testSalesCustomer(SalesCustomerTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSalesCustomer -->
+      </class> <!-- people.SalesCustomerTest -->
+      <class name="pos.SearchItemTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:pos.SearchItemTest@1b266842]" started-at="2026-02-13T02:47:12 IST" name="initPages" finished-at="2026-02-13T02:47:12 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewPos()[pri:0, instance:pos.SearchItemTest@1b266842]" started-at="2026-02-13T02:47:12 IST" name="testViewPos" description="view pos test here" finished-at="2026-02-13T02:47:13 IST" duration-ms="1806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewPos -->
+      </class> <!-- pos.SearchItemTest -->
+      <class name="purchase.ViewPurchaseListTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:purchase.ViewPurchaseListTest@329dbdbf]" started-at="2026-02-13T02:47:40 IST" name="initPages" finished-at="2026-02-13T02:47:40 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testPurchaseList()[pri:0, instance:purchase.ViewPurchaseListTest@329dbdbf]" started-at="2026-02-13T02:47:40 IST" name="testPurchaseList" description="view purchase list test here" finished-at="2026-02-13T02:47:41 IST" duration-ms="1080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPurchaseList -->
+      </class> <!-- purchase.ViewPurchaseListTest -->
+      <class name="settings.ViewInventoryTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:settings.ViewInventoryTest@7f8a9499]" started-at="2026-02-13T02:47:54 IST" name="initPages" finished-at="2026-02-13T02:47:54 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testInventory()[pri:0, instance:settings.ViewInventoryTest@7f8a9499]" started-at="2026-02-13T02:47:54 IST" name="testInventory" description="view inventory test here" finished-at="2026-02-13T02:48:04 IST" duration-ms="10078" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (434a97c6b057315635fd8442c0178b22)] -> xpath: //p[normalize-space()='Inventory']] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: [[ChromeDriver: chrome on windows (434a97c6b057315635fd8442c0178b22)] -> xpath: //p[normalize-space()='Inventory']] (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at prodreports.ViewInventory.viewInventory(ViewInventory.java:22)
+at settings.ViewInventoryTest.testInventory(ViewInventoryTest.java:22)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInventory -->
+      </class> <!-- settings.ViewInventoryTest -->
+      <class name="role.ViewUserManagementTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:role.ViewUserManagementTest@4bf48f6]" started-at="2026-02-13T02:48:11 IST" name="initPages" finished-at="2026-02-13T02:48:11 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testSale()[pri:0, instance:role.ViewUserManagementTest@4bf48f6]" started-at="2026-02-13T02:48:11 IST" name="testSale" description="view user management test here" finished-at="2026-02-13T02:48:13 IST" duration-ms="1715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSale -->
+      </class> <!-- role.ViewUserManagementTest -->
+      <class name="product.ViewProductImportTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.ViewProductImportTest@50313382]" started-at="2026-02-13T02:47:33 IST" name="initPages" finished-at="2026-02-13T02:47:33 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testProductImport()[pri:0, instance:product.ViewProductImportTest@50313382]" started-at="2026-02-13T02:47:33 IST" name="testProductImport" description="view product import test here" finished-at="2026-02-13T02:47:34 IST" duration-ms="1052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testProductImport -->
+      </class> <!-- product.ViewProductImportTest -->
+      <class name="product.CreateNewProductTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.CreateNewProductTest@52815fa3]" started-at="2026-02-13T02:47:31 IST" name="initPages" finished-at="2026-02-13T02:47:31 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testCreateNewProduct()[pri:0, instance:product.CreateNewProductTest@52815fa3]" started-at="2026-02-13T02:47:31 IST" name="testCreateNewProduct" description="create new product test here" finished-at="2026-02-13T02:47:33 IST" duration-ms="1435" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#select2\-brand_id\-we\-container"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=select2-brand_id-we-container, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#select2\-brand_id\-we\-container"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=select2-brand_id-we-container, using=id}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy17.getTagName(Unknown Source)
+at org.openqa.selenium.support.ui.Select.<init>(Select.java:41)
+at product.CreateNewProduct.createProduct(CreateNewProduct.java:36)
+at product.CreateNewProductTest.testCreateNewProduct(CreateNewProductTest.java:33)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewProduct -->
+      </class> <!-- product.CreateNewProductTest -->
+      <class name="people.SearchCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.SearchCustomerTest@bb9e6dc]" started-at="2026-02-13T02:47:24 IST" name="initPages" finished-at="2026-02-13T02:47:24 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewCustomer()[pri:0, instance:people.SearchCustomerTest@bb9e6dc]" started-at="2026-02-13T02:47:24 IST" name="testViewCustomer" description="search customer test here" finished-at="2026-02-13T02:47:24 IST" duration-ms="88" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='search']"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//input[@type='search'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@type='search']"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//input[@type='search'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy17.sendKeys(Unknown Source)
+at people.SearchCustomer.searchCustomer(SearchCustomer.java:17)
+at people.SearchCustomerTest.testViewCustomer(SearchCustomerTest.java:21)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewCustomer -->
+      </class> <!-- people.SearchCustomerTest -->
+      <class name="people.ViewPeopleTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.ViewPeopleTest@7a3793c7]" started-at="2026-02-13T02:47:13 IST" name="initPages" finished-at="2026-02-13T02:47:13 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testPeople()[pri:0, instance:people.ViewPeopleTest@7a3793c7]" started-at="2026-02-13T02:47:13 IST" name="testPeople" description="view people test here" finished-at="2026-02-13T02:47:16 IST" duration-ms="2522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPeople -->
+      </class> <!-- people.ViewPeopleTest -->
+      <class name="profile.ViewProfileTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:profile.ViewProfileTest@463fd068]" started-at="2026-02-13T02:47:03 IST" name="initPages" finished-at="2026-02-13T02:47:03 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewProfile()[pri:0, instance:profile.ViewProfileTest@463fd068]" started-at="2026-02-13T02:47:03 IST" name="testViewProfile" description="view profile test" finished-at="2026-02-13T02:47:08 IST" duration-ms="5081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewProfile -->
+      </class> <!-- profile.ViewProfileTest -->
+      <class name="settings.ViewWebsiteSettingTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:settings.ViewWebsiteSettingTest@59e2d8e3]" started-at="2026-02-13T02:47:51 IST" name="initPages" finished-at="2026-02-13T02:47:51 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testWebsiteSettings()[pri:0, instance:settings.ViewWebsiteSettingTest@59e2d8e3]" started-at="2026-02-13T02:47:51 IST" name="testWebsiteSettings" description="view website settings test here" finished-at="2026-02-13T02:47:51 IST" duration-ms="462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWebsiteSettings -->
+      </class> <!-- settings.ViewWebsiteSettingTest -->
+      <class name="people.ViewSupplierTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.ViewSupplierTest@589da3f3]" started-at="2026-02-13T02:47:26 IST" name="initPages" finished-at="2026-02-13T02:47:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testViewSupplier()[pri:0, instance:people.ViewSupplierTest@589da3f3]" started-at="2026-02-13T02:47:26 IST" name="testViewSupplier" description="view supplier test here" finished-at="2026-02-13T02:47:28 IST" duration-ms="1468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testViewSupplier -->
+      </class> <!-- people.ViewSupplierTest -->
+      <class name="people.DeleteCustomerTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:people.DeleteCustomerTest@6692b6c6]" started-at="2026-02-13T02:47:26 IST" name="initPages" finished-at="2026-02-13T02:47:26 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testDeleteCustomer()[pri:0, instance:people.DeleteCustomerTest@6692b6c6]" started-at="2026-02-13T02:47:26 IST" name="testDeleteCustomer" description="delete customer test here" finished-at="2026-02-13T02:47:26 IST" duration-ms="75" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[6]/div[1]/button[2]"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//tbody/tr[1]/td[6]/div[1]/button[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//tbody/tr[1]/td[6]/div[1]/button[2]"}
+  (Session info: chrome=145.0.7632.45)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [434a97c6b057315635fd8442c0178b22, findElement {value=//tbody/tr[1]/td[6]/div[1]/button[2], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.45, chrome: {chromedriverVersion: 145.0.7632.46 (9b899469dedf..., userDataDir: C:\Users\LAPTOP\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65142}, goog:processID: 24248, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65142/devtoo..., se:cdpVersion: 145.0.7632.45, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 434a97c6b057315635fd8442c0178b22
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy17.click(Unknown Source)
+at people.DeleteCustomer.deleteCustomer(DeleteCustomer.java:24)
+at people.DeleteCustomerTest.testDeleteCustomer(DeleteCustomerTest.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteCustomer -->
+      </class> <!-- people.DeleteCustomerTest -->
+      <class name="settings.ViewGeneralSettingTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:settings.ViewGeneralSettingTest@2b72cb8a]" started-at="2026-02-13T02:47:51 IST" name="initPages" finished-at="2026-02-13T02:47:51 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testGeneralSetting()[pri:0, instance:settings.ViewGeneralSettingTest@2b72cb8a]" started-at="2026-02-13T02:47:51 IST" name="testGeneralSetting" description="view general settings test here" finished-at="2026-02-13T02:47:54 IST" duration-ms="2946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGeneralSetting -->
+      </class> <!-- settings.ViewGeneralSettingTest -->
+      <class name="product.ViewUnitTest">
+        <test-method is-config="true" signature="initPages()[pri:0, instance:product.ViewUnitTest@14a50707]" started-at="2026-02-13T02:47:36 IST" name="initPages" finished-at="2026-02-13T02:47:36 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="testUnit()[pri:0, instance:product.ViewUnitTest@14a50707]" started-at="2026-02-13T02:47:36 IST" name="testUnit" description="view unit test here" finished-at="2026-02-13T02:47:37 IST" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUnit -->
+      </class> <!-- product.ViewUnitTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

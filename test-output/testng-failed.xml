@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="product.CreateNewProductTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="initPages"/>
+          <include name="testCreateNewProduct"/>
+        </methods>
+      </class> <!-- product.CreateNewProductTest -->
+      <class name="people.SearchCustomerTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="testViewCustomer"/>
+          <include name="initPages"/>
+        </methods>
+      </class> <!-- people.SearchCustomerTest -->
+      <class name="people.DeleteCustomerTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="initPages"/>
+          <include name="testDeleteCustomer"/>
+        </methods>
+      </class> <!-- people.DeleteCustomerTest -->
+      <class name="settings.ViewInventoryTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="testInventory"/>
+          <include name="initPages"/>
+        </methods>
+      </class> <!-- settings.ViewInventoryTest -->
+      <class name="people.SalesCustomerTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="initPages"/>
+          <include name="testSalesCustomer"/>
+        </methods>
+      </class> <!-- people.SalesCustomerTest -->
+      <class name="people.EditCustomerTest">
+        <methods>
+          <include name="setup"/>
+          <include name="testEditCustomer"/>
+          <include name="tearDown"/>
+          <include name="initPages"/>
+        </methods>
+      </class> <!-- people.EditCustomerTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
